@@ -1,6 +1,3 @@
-# Task-Management
-task Management website like JIRA
-
 TaskFlow | Simple Task Management App
 
 TaskFlow is a task management application like Jira or Trello. Users can create tasks, assign work, track progress, and manage daily activities easily.
